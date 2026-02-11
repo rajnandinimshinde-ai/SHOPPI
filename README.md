@@ -1,0 +1,1 @@
+A fully functional multi-page e-commerce website built using HTML, CSS, Bootstrap and JavaScript with cart, checkout and order management system using localStorage.
